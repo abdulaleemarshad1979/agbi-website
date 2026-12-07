@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AGBI Admin</title>
+<link rel="icon" href="/assets/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=2">
+<link rel="stylesheet" href="/admin/admin.css?v=2">
+</head>
+<body data-page="admin">
+<header class="nav" hidden>
+  <a class="brand" href="#home">
+    <img src="/assets/logo.svg" alt="Aditya University">
+    <span><b>AGBI</b>Admin Panel</span>
+  </a>
+  <nav class="links" id="links">
+    <a href="#home" class="active">Home</a><a href="#registered">Registered</a><a href="#programs">Programs</a>
+  </nav>
+  <button class="btn line" id="signout">Sign out</button>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button>
+</header>
+
+<main id="view" aria-live="polite"></main>
+
+<script src="/icons.js?v=2"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/main.js?v=2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="/config.js?v=2"></script>
+<script src="/common.js?v=2"></script>
+<script src="/admin/admin.js?v=2"></script>
+</body>
+</html>

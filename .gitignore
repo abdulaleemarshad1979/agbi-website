@@ -1,0 +1,9 @@
+.claude/
+.vercel/
+.env*
+
+# old unused pages, kept on disk only
+/programs.html
+/startups.html
+/about.html
+/contact.html

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGBI – Aditya Global Business Incubator</title>
+<meta name="description" content="AGBI, Aditya University's incubator: programs, startups and online registration.">
+<link rel="icon" href="assets/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body data-page="index">
+<main>
+<section class="screen hero" id="home">
+  <div class="split">
+    <div class="copy">
+      <h1 data-hero-title><span class="ln"><span>Build What’s</span></span><span class="ln"><span><em>Next.</em></span></span></h1>
+      <h3 data-fade>AGBI – Aditya Global Business Incubator</h3>
+      <p data-fade>Empowering student innovators, nurturing ideas, <br>and building ventures for a better tomorrow.</p>
+      <div class="row" data-fade>
+        <a class="btn solid magnetic" href="#contact" data-apply>Apply for Incubation <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn line magnetic" href="#programs">Explore Programs</a>
+      </div>
+    </div>
+    <div class="shape hero-scene">
+      <img class="media" src="assets/building.webp" alt="Aditya University main entrance and building">
+      <video id="film" class="media" src="assets/campus.mp4" preload="auto" muted loop playsinline aria-label="AGBI campus video"></video>
+      <button class="play" id="play" aria-label="Play AGBI video"></button>
+      <div class="vctl" id="vctl" hidden><button id="pause">Pause</button><button id="sound">Sound on</button></div>
+    </div>
+  </div>
+
+  <ul class="stats glass" data-reveal>
+    <li><svg><use href="#i-users"/></svg><div><b><span class="count" data-to="500">500</span>+</b>Students Engaged</div></li>
+    <li><svg><use href="#i-bulb"/></svg><div><b><span class="count" data-to="50">50</span>+</b>Startups Supported</div></li>
+    <li><svg><use href="#i-trophy"/></svg><div><b>₹1Cr+</b>Funding Facilitated</div></li>
+  </ul>
+
+  <div class="how">
+    <div data-reveal>
+      <small class="kicker">How It Works</small>
+      <h2 data-split>From an Idea<br>to a Venture</h2>
+      <p>A structured journey to turn your ideas <br>into impactful startups.</p>
+      <a class="btn line sm" href="#programs">Learn More <svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <ol class="steps">
+      <li class="glass" data-reveal><i>1</i><div><b>Apply &amp; Pitch</b>Share your idea and show us your vision.</div><svg><use href="#i-doc"/></svg></li>
+      <li class="glass" data-reveal><i>2</i><div><b>Get Supported</b>Access mentorship, resources and funding.</div><svg><use href="#i-users"/></svg></li>
+      <li class="glass" data-reveal><i>3</i><div><b>Grow Your Startup</b>Scale your venture with our ecosystem.</div><svg><use href="#i-rocket"/></svg></li>
+    </ol>
+  </div>
+</section>
+
+<section class="screen programs" id="programs">
+  <div class="split">
+    <div class="copy">
+      <h2 class="big" data-split>Programs to<br>Fuel <em>Innovation</em></h2>
+      <p class="lead" data-reveal>Tailored programs to support founders <br>at every stage of their journey.</p>
+    </div>
+    <div class="shape office"><img class="media" src="assets/w4.jpg" alt="Students and mentors at the AGBI incubation lounge"></div>
+  </div>
+
+  <ul class="cards">
+    <li data-reveal><a class="glass card" data-tilt href="#contact"><svg><use href="#i-sprout"/></svg><div><b>Incubation<br>Support</b>Turn your ideas into scalable ventures.</div><span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+    <li data-reveal><a class="glass card" data-tilt href="#contact"><svg><use href="#i-users"/></svg><div><b>Mentorship<br>Network</b>Learn from industry experts and faculty.</div><span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+    <li data-reveal><a class="glass card" data-tilt href="#contact"><svg><use href="#i-coins"/></svg><div><b>Funding<br>Opportunities</b>Access seed funding and grants.</div><span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+    <li data-reveal><a class="glass card" data-tilt href="#flagship"><svg><use href="#i-gear"/></svg><div><b>Innovation<br>Workshops</b>Build skills with hands-on workshops.</div><span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+  </ul>
+
+  <div class="upcoming" id="upcoming">
+    <h2 data-split>Upcoming <em>Programs</em></h2>
+    <p id="eventsNote" role="status">Loading programs…</p>
+    <ul class="events" id="events"></ul>
+  </div>
+
+  <div class="flag" id="flagship">
+    <div data-reveal>
+      <small class="kicker">Our Flagship Programs</small>
+      <h2 data-split>Where Ideas<br>Meet Opportunity</h2>
+      <p>Get access to world-class resources, mentorship and a thriving innovation ecosystem at AGBI.</p>
+      <button class="btn line sm" id="more" aria-expanded="false" aria-controls="shops">Explore All Programs <svg><use href="#i-arrow"/></svg></button>
+    </div>
+    <figure data-reveal><img data-speed=".05" src="assets/talk.jpg" alt="A mentor addressing students during an AGBI session"></figure>
+  </div>
+
+  <ul class="shops" id="shops" hidden>
+    <li><img src="assets/w1.jpg" alt="" loading="lazy">Idea Spark-2025</li>
+    <li><img src="assets/w2.jpg" alt="" loading="lazy">Digital Business Readiness BootCamp</li>
+    <li><img src="assets/w3.jpg" alt="" loading="lazy">3-Days Design Thinking &amp; IPR Session</li>
+    <li><img src="assets/w4.jpg" alt="" loading="lazy">Management Development Program</li>
+    <li><img src="assets/w5.jpg" alt="" loading="lazy">Entrepreneurship Awareness Program</li>
+  </ul>
+</section>
+
+<section class="screen startups" id="startups">
+  <div class="copy">
+    <h2 class="big" data-split>Innovative<br>Ventures, <em>Real Impact</em></h2>
+    <p class="lead" data-reveal>Discover the startups incubated at AGBI <br>and the ideas shaping tomorrow.</p>
+  </div>
+  <ul class="logos">
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s1.webp" alt="FL Technologies"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s2.webp" alt="Night Out"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s3.webp" alt="Trigid"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s4.webp" alt="Hydro Tribe"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s5.webp" alt="BBadz"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s6.webp" alt="SolveEmpire"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s7.webp" alt="Agumentik"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s8.webp" alt="Get my Tailor"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s9.webp" alt="Itz My Choice"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s10.webp" alt="Project Genesis AI Labs"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s11.webp" alt="Rise 9 Technologies"></div></li>
+    <li data-reveal><div class="glass" data-tilt><img src="assets/s12.webp" alt="VLSI School"></div></li>
+  </ul>
+</section>
+
+<section class="screen about" id="about">
+  <div class="split">
+    <div class="copy">
+      <h2 class="big" data-split>About Aditya<br>Global Business <em>Incubator</em></h2>
+      <p class="lead" data-reveal>AGBI is the innovation engine of Aditya University, dedicated to nurturing entrepreneurial talent, supporting early-stage startups, and fostering a culture of innovation on campus.</p>
+      <div data-reveal><a class="btn solid magnetic" href="https://www.adityauniversity.in/agbi" target="_blank" rel="noopener">Learn More <svg><use href="#i-arrow"/></svg></a></div>
+    </div>
+    <div class="shape campus"><img class="media" src="assets/building.webp" alt="Aditya University campus building"></div>
+  </div>
+  <ul class="trio">
+    <li class="glass" data-reveal><svg><use href="#i-eye"/></svg><div><b>Our Vision</b>To be a leading incubator for innovation and entrepreneurship.</div></li>
+    <li class="glass" data-reveal><svg><use href="#i-rocket"/></svg><div><b>Our Mission</b>To empower students and startups with the right ecosystem.</div></li>
+    <li class="glass" data-reveal><svg><use href="#i-chart"/></svg><div><b>Our Impact</b>Building a startup-driven future together.</div></li>
+  </ul>
+</section>
+
+<section class="screen contact" id="contact">
+  <img class="backdrop" data-speed=".08" src="assets/building.webp" alt="">
+  <div class="copy">
+    <h2 class="big" data-split>Contact Us</h2>
+    <p class="lead" data-reveal>Have a question, idea or collaboration in mind? <br>We’d love to hear from you.</p>
+    <ul class="info" data-reveal>
+      <li><svg><use href="#i-pin"/></svg><div><b>Aditya University</b>Surampalem, Andhra Pradesh</div></li>
+      <li><svg><use href="#i-mail"/></svg><a href="mailto:info@adityauniversity.in">info@adityauniversity.in</a></li>
+      <li><svg><use href="#i-phone"/></svg><a href="tel:+919989776661">+91 9989 776661</a></li>
+    </ul>
+  </div>
+  <form class="glass form" id="form" data-reveal>
+    <h3>Send Us a Message</h3>
+    <input name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
+    <input name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
+    <textarea name="message" rows="4" placeholder="Your Message" aria-label="Your message" required></textarea>
+    <button class="btn solid" type="submit">Send Message <svg><use href="#i-arrow"/></svg></button>
+    <p id="note" role="status"></p>
+  </form>
+</section>
+</main>
+
+<script src="icons.js?v=2"></script>
+<script src="layout.js?v=2"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js?v=2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="config.js?v=2"></script>
+<script src="common.js?v=2"></script>
+<script src="programs.js?v=2"></script>
+</body>
+</html>
